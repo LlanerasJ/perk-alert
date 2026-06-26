@@ -1,0 +1,22 @@
+insert into reward_chains (name, notes) values
+  ('Starbucks', 'Starbucks Rewards'),
+  ('Chipotle', 'Chipotle Rewards'),
+  ('Panera Bread', 'MyPanera'),
+  ('Dunkin''', 'DD Perks'),
+  ('Subway', 'Subway MyWay Rewards'),
+  ('Panda Express', 'Panda Rewards'),
+  ('Chick-fil-A', 'Chick-fil-A One'),
+  ('Taco Bell', 'Taco Bell Rewards'),
+  ('Wendy''s', 'Wendy''s Rewards'),
+  ('McDonald''s', 'MyMcDonald''s Rewards'),
+  ('Burger King', 'Royal Perks'),
+  ('Domino''s', 'Domino''s Rewards'),
+  ('Papa John''s', 'Papa Rewards'),
+  ('Sonic Drive-In', 'SONIC Ordering App Rewards'),
+  ('Jersey Mike''s', 'Jersey Mike''s Rewards'),
+  ('Five Guys', 'Five Guys Rewards'),
+  ('Shake Shack', 'Shack App Rewards'),
+  ('Jamba', 'Jamba Rewards'),
+  ('Krispy Kreme', 'Krispy Kreme Rewards'),
+  ('Baskin-Robbins', 'Baskin-Robbins Rewards')
+on conflict (name) do nothing;
