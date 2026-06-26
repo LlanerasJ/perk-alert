@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "PerkAlert",
+    "slug": "perk-alert",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "perkalert",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.perkalert.app",
+      "infoPlist": {
+        "UIBackgroundModes": ["location", "fetch"],
+        "NSLocationWhenInUseUsageDescription": "PerkAlert checks nearby restaurants for rewards programs you can use.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "PerkAlert uses background location to alert you when you arrive at a restaurant with a rewards program, even when the app is closed. Location data stays on your device."
+      }
+    },
+    "android": {
+      "package": "com.perkalert.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "isAndroidBackgroundLocationEnabled": true,
+          "locationAlwaysAndWhenInUsePermission": "PerkAlert uses background location to alert you when you arrive at a restaurant with a rewards program, even when the app is closed. Location data stays on your device."
+        }
+      ],
+      "expo-notifications",
+      "expo-task-manager"
+    ]
+  }
+}
